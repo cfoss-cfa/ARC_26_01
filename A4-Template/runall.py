@@ -5,9 +5,13 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from window_count.src.main import analyse as count_windows
+from external_wall_count.src.main import analyse as count_external_walls
 from settings import MODEL_PATH
 
-ANALYSES = {"window_count": count_windows}
+ANALYSES = {
+    "window_count": count_windows,
+    "external_wall_count": count_external_walls
+}
 
 
 def save_result(result, results_dir):
