@@ -22,6 +22,8 @@ class StarterTests(unittest.TestCase):
             root = Path(directory)
             capability = root / "capability"
             capability.mkdir()
+            shutil.copytree(ROOT / "external_wall_count", capability / "external_wall_count",
+                            ignore=shutil.ignore_patterns("__pycache__", "results"))
             shutil.copy2(ROOT / "runall.py", capability / "runall.py")
             shutil.copytree(ROOT / "window_count", capability / "window_count",
                             ignore=shutil.ignore_patterns("__pycache__", "results"))
