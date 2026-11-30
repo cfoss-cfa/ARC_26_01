@@ -1,5 +1,5 @@
 # Week 11 IFC starter
-# README A4a - NOTE: THIS IS A4a
+
 
 A minimal extension of the course's
 [Working Together example](https://github.com/timmcginley/41934/blob/main/Activities/workingTogether.md).
