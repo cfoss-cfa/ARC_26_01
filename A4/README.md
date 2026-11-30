@@ -1,4 +1,4 @@
-# README A4a - NOTE: THIS IS A4a!
+# README A4a - NOTE: THIS IS A4a
 
 **DTU - Advanced BIM (41934)**  
 **Group: ARC_26_01 - Architecture - s234281 & s234297**
