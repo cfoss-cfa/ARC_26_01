@@ -1,1 +1,0 @@
-# External wall count
