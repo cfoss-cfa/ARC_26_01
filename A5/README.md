@@ -72,10 +72,3 @@ However, the tool is only as reliable as the data available in the IFC model. It
 **Advanced Building Design Level:** C – Design Development (proposed).
 
 We see value in using the tool throughout the design process, once facade materials and colours have been assigned. However, we believe it provides particular value during the final design and approval stages, where it can support compliance reviews and provide a quick overview of potential issues.
-
----
-
-## References
-
-- [A3 – Tutorial](../A3/)
-- [A4 – Facade Material and Colour Checker](../A4/)
