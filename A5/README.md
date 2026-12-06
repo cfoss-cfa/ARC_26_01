@@ -39,19 +39,23 @@ Overall, the course has broadened my understanding of BIM, data structures and r
 
 ### Learning Experience
 
-*To be completed.*
+Something I found particularly interesting throughout the course was discovering the many ways which we can use the information stored in a building model. Though I have had experience with both Blender and Python, I have not previously given much thought to how the structure and accessibility influences what we are able to do with it.
+
+I liked the freedom we were given throughout the course, although I did at times find it difficult to navigate the assignments and understand what was expected of us. In its own way, however, this encouraged us to explore things ourselves, and I appreciated the amount of material made available through the course website.
 
 ### Tutorial Development
 
-*To be completed.*
+Developing a tutorial in GitHub was also quite a learning curve. We decided to make a tutorial about how to use GitHub, though we were beginners ourselves. But it somehow made the process super natural, as we ourselves knew the struggles and difficulties of getting to know the program, and with everything fresh in memory it was easy to come up with tips based on our own experience.
 
 ### Future Use of OpenBIM
 
-*To be completed.*
+Having worked with the reuse of concrete elements in my bachelor's thesis, I think it could be interesting to explore how OpenBIM could contribute to the assessment and documentation of existing building elements. I also think there is great value in being able to develop smaller tools for specific problems encountered throughout one's professional life. Rather than necessarily working directly with BIM on a daily basis, I could see myself making use of some of the methods introduced in this course when relevant.
 
 ### Wrap-up
 
-*To be completed.*
+One of the things I take away from A1–A5 is how much of the work involved in developing a tool actually lies in defining the problem itself. In our case, something as seemingly straightforward as identifying the colour or material of a facade introduced a number of questions that we had not necessarily considered beforehand. If I were to do the assignments again, I think I would spend more time experimenting with the available information before deciding exactly what we wanted our tool to do.
+
+Whilst I found the structure of the course somewhat confusing at times, I think the open nature of the assignments worked quite well in allowing us to take the project in our own direction. 
 
 ---
 
