@@ -1,7 +1,7 @@
 **DTU - Advanced BIM (41934)**  
 **Group: ARC_26_01 - Architecture, s234281 & s234297**
 
-## 1. Individual Reflection, s234281
+## 1. Individual Reflection, s234297
 
 ### Learning Experience
 
@@ -35,7 +35,7 @@ Overall, the course has broadened my understanding of BIM, data structures and r
 
 ---
 
-## 2. Individual Reflection – s234297
+## 2. Individual Reflection, s234281
 
 ### Learning Experience
 
